@@ -8,7 +8,7 @@ A simple and modern landing page built using HTML and Tailwind CSS. This project
 
 > Add screenshot here after uploading your project  
 Example:  
-`screenshot.png`
+`Screenshot 2026-06-17 212618.png`
 
 ---
 
